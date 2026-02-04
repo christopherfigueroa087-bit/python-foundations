@@ -12,3 +12,5 @@ except ValueError:
     print("No es un valor de tipo entero")
 finally:
     print("FIN DE LA EJECUCION")
+
+print("Hola")
